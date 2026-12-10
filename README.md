@@ -10,8 +10,7 @@ this repo connects them to your desktop.**
 
 You need the [HEV Suit theme](https://github.com/AlxWolfenstein97/omarchy-hev-suit-theme)
 first. It holds the sounds, and they only play while it's your current theme.
-Install it with **Install > Style > Theme** in the Omarchy menu
-(`Super + Alt + Space`), using this address:
+Install it with **Install > Style > Theme** in the Omarchy menu, using this address:
 
 ```
 https://github.com/AlxWolfenstein97/omarchy-hev-suit-theme
