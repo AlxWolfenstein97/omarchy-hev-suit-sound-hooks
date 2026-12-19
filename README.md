@@ -42,7 +42,6 @@ screen has no place to hook one in, so that needs
 
 ```bash
 omarchy plugin add https://github.com/AlxWolfenstein97/omarchy-lock-sound.git --enable
-omarchy-restart-shell
 ```
 
 ## What you'll hear
