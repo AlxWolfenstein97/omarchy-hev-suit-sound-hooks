@@ -1,10 +1,10 @@
 #!/bin/bash
 # omarchy-sound <name>
-# Plays ~/.local/state/omarchy/current/theme/sounds/<name>.ogg when present.
-# No theme file → silence (no freedesktop fallback).
-NAME=$1
-[[ -n $NAME ]] || exit 0
-THEME_SOUND="$HOME/.local/state/omarchy/current/theme/sounds/$NAME.ogg"
-[[ -f $THEME_SOUND ]] || exit 0
-setsid paplay "$THEME_SOUND" >/dev/null 2>&1 &
+# Plays the current theme's sounds/<name>.ogg when it has one, in the
+# background; otherwise nothing.
+name=$1
+[[ -n $name ]] || exit 0
+file="$HOME/.local/state/omarchy/current/theme/sounds/$name.ogg"
+[[ -f $file ]] || exit 0
+setsid -f pw-play "$file" >/dev/null 2>&1
 exit 0

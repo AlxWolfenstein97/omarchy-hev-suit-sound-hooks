@@ -85,14 +85,13 @@ them live here.
 
 | File | What it does |
 |------|--------------|
-| `~/.local/bin/omarchy-sound` | Plays `~/.local/state/omarchy/current/theme/sounds/<name>.ogg` with `paplay`, in the background, if the file exists. Otherwise it does nothing. It works with any theme that has those files. |
+| `~/.local/bin/omarchy-sound` | Plays `~/.local/state/omarchy/current/theme/sounds/<name>.ogg` with `pw-play`, in the background, if the file exists. Otherwise it does nothing. It works with any theme that has those files. |
 | `~/.config/omarchy/hooks/post-boot.d/hev-sound.hook` | Runs `omarchy-sound login` when Hyprland starts. |
 | `~/.config/omarchy/hooks/battery-low.d/hev-sound.hook` | Runs `omarchy-sound battery` when Omarchy's battery service warns. |
 | `~/.config/omarchy/hooks/post-update.d/hev-sound.hook` | Plays `update` at the end of `omarchy update`. |
 
 The sources are in `sound-wiring/`, to read before installing.
-`uninstall-sounds.sh` removes exactly these four files, plus the update
-sound's debug log if there is one.
+`uninstall-sounds.sh` removes exactly these four files.
 
 ### The update cue
 
@@ -100,8 +99,7 @@ Omarchy runs its post-update hooks partway through an update: after system
 packages and migrations, before AUR packages and mise. So the hook notes the
 `omarchy-update` process that started it and waits for it to exit before
 playing, which is about when "Done, press any key" shows. Running
-`omarchy hook post-update` by hand plays straight away. Its log is
-`~/.local/state/omarchy/hev-update-sound.log`.
+`omarchy hook post-update` by hand plays straight away.
 
 ### Credits
 

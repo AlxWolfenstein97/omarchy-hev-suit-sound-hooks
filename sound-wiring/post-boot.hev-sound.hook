@@ -1,2 +1,2 @@
 #!/bin/bash
-omarchy-sound login
+"$HOME/.local/bin/omarchy-sound" login

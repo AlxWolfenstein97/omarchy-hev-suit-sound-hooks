@@ -1,2 +1,2 @@
 #!/bin/bash
-omarchy-sound battery
+"$HOME/.local/bin/omarchy-sound" battery
