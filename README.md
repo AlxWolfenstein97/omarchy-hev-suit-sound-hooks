@@ -30,6 +30,12 @@ Try it:
 omarchy-sound login
 ```
 
+To update later, pull and install again from the same folder:
+
+```bash
+git pull && ./install-sounds.sh
+```
+
 Want a sound for a wrong password on the lock screen too? Omarchy's lock
 screen has no place to hook one in, so that needs
 [Lock Sound](https://github.com/AlxWolfenstein97/omarchy-lock-sound) as well:
