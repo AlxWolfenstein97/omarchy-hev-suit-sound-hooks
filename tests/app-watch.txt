@@ -1,0 +1,4 @@
+# App watch: see tests/app_watch.py. Tab-separated: name, url, pattern, [section].
+# The hooks Omarchy fires (newest stable release ships a folder for each);
+# the sounds ride on post-boot, battery-low and post-update.
+omarchy-hooks	https://api.github.com/repos/omacom/omarchy/git/trees/{gh-release:omacom/omarchy}?recursive=1	"path":"config/omarchy/hooks/([a-z-]+)\.d"

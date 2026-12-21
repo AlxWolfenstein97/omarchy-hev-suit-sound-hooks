@@ -1,0 +1,7 @@
+# From https://api.github.com/repos/omacom/omarchy/git/trees/v4.6.1?recursive=1
+battery-low
+font-set
+post-boot
+post-update
+pre-refresh-pacman
+theme-set

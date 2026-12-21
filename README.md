@@ -100,6 +100,13 @@ packages and migrations, before AUR packages and mise. So the hook notes the
 playing, which is about when "Done, press any key" shows. Running
 `omarchy hook post-update` by hand plays straight away.
 
+### Kept working
+
+A weekly job checks that Omarchy's newest stable release still has the
+`post-boot`, `battery-low` and `post-update` hooks the sounds ride on
+(`tests/app-watch.txt`), so a renamed hook shows up before the sounds go
+quiet.
+
 ### Credits
 
 - Voice: **Kerensa "Goth_Lady1987" Hayes**, from
